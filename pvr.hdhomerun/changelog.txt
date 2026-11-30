@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.2.6
 - Updated JsonCpp from 1.9.4 to 1.9.8
 - Updated HDHomeRun from 7c54382 to 20260313
