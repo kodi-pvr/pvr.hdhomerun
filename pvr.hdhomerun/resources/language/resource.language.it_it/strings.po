@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-10-26 07:45+0000\n"
+"PO-Revision-Date: 2026-12-15 02:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-hdhomerun/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "HDHomeRun PVR Client"
@@ -44,7 +44,7 @@ msgstr "Nascondi i canali duplicati"
 
 msgctxt "#32005"
 msgid "Mark new show"
-msgstr "Contrassegna nuovo spettacolo"
+msgstr "Contrassegna nuova serie"
 
 #. label: Device Discovery - http_discovery
 msgctxt "#32006"
@@ -74,4 +74,4 @@ msgstr "Usa l'API web Silicondust per restituire i dispositivi HDHomeRun conness
 #. help: Device Discovery - force_ip
 msgctxt "#32101"
 msgid "When other discovery methods do not work, enter an [B]IPv4[/B] address of a HDHomeRun device to explicitly search only that IP. This works when Broadcast and HTTP discovery do not find devices due to LAN/WAN differences in Client/Tuner. Restart Addon by Disabling and Enabling when changed."
-msgstr "Quando altri metodi di rilevamento non funzionano, inserisci un indirizzo IPv4 di un dispositivo HDHomeRun per cercare esplicitamente solo quell'IP. Funziona quando il rilevamento Broadcast e HTTP Discovery non trovano dispositivi a causa di differenze LAN/WAN in Client/Tuner. Riavvia l'add-on disattivandolo e riattivandolo dopo aver apportato le modifiche."
+msgstr "Quando altri metodi di rilevamento non funzionano, inserisci un indirizzo [B]IPv4[/B] di un dispositivo HDHomeRun per cercare esplicitamente solo quell'IP. Funziona quando il rilevamento Broadcast e HTTP non trovano dispositivi a causa di differenze LAN/WAN tra client e sintonizzatore. Riavvia l'add-on disabilitandolo e riabilitandolo dopo ogni modifica."
